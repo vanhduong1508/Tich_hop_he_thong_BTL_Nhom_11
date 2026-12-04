@@ -1,0 +1,81 @@
+{
+  "info": {
+    "name": "Tich hop hoc phi",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "IF01 POST /registrations — Academic"
+  },
+  "item": [
+    {
+      "name": "TC01 Dang ky thanh cong",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentId\": \"SV001\",\n  \"courseId\": \"IT4001\"\n}"
+        },
+        "url": "http://localhost:3001/registrations"
+      }
+    },
+    {
+      "name": "TC02 Dang ky trung",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentId\": \"SV001\",\n  \"courseId\": \"IT4001\"\n}"
+        },
+        "url": "http://localhost:3001/registrations"
+      }
+    },
+    {
+      "name": "TC08 Thieu truong",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentId\": \"SV001\"\n}"
+        },
+        "url": "http://localhost:3001/registrations"
+      }
+    },
+    {
+      "name": "TC08 Hoc phan khong ton tai",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentId\": \"SV003\",\n  \"courseId\": \"IT9999\"\n}"
+        },
+        "url": "http://localhost:3001/registrations"
+      }
+    },
+    {
+      "name": "TC03 Dang ky lop suc chua 1",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentId\": \"SV001\",\n  \"courseId\": \"IT4002\"\n}"
+        },
+        "url": "http://localhost:3001/registrations"
+      }
+    },
+    {
+      "name": "TC06 Gui thong bao loi",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentId\": \"SV_BADMAIL\",\n  \"courseId\": \"IT4003\"\n}"
+        },
+        "url": "http://localhost:3001/registrations"
+      }
+    }
+  ]
+}
